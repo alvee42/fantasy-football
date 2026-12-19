@@ -6,3 +6,10 @@ fantasy_data_v2_2025/
 
 # Virtual environment
 venv/
+
+# Breakout model caches and outputs
+breakout/data/
+breakout/output/
+
+# Python caches
+__pycache__/
